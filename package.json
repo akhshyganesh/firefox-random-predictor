@@ -1,0 +1,16 @@
+{
+  "name": "firefox-random-predictor",
+  "version": "1.0.0",
+  "description": "Predict Firefox Math.random() outputs from 3 observed values",
+  "main": "predict.js",
+  "scripts": {
+    "predict": "node predict.js"
+  },
+  "dependencies": {
+    "z3-solver": "^4.13.0"
+  }
+}
+
+
+
+
